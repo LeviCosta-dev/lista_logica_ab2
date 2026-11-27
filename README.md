@@ -55,4 +55,4 @@ Formato do texto: uma sentença por frase; a conclusão vem após "Logo," / "Por
 | Parte | Quem |
 |---|---|
 | Arquitetura, ideias, assinaturas de funções, bibliotecas, testes, exemplos, Makefile e este README | **Claude (Anthropic)** |
-| Enunciado, requisitos, escolha da linguagem (C++) e do estilo de código, execução e conferência dos resultados, decisões de projeto, código das questões 1 e 2 | **Levi Cavalcante Costa** — *(ajuste esta linha para refletir exatamente o que você fez)* |
+| Enunciado, requisitos, escolha da linguagem (C++) e do estilo de código, execução e conferência dos resultados, decisões de projeto, código das questões 1 e 2 | **Levi Cavalcante Costa** |
